@@ -6,8 +6,6 @@ Designed to make managing Android devices, diagnosing issues, and removing unwan
 
 ![ADB GUI ToolBox Screenshot](adb_guiscreenshorts.jpg)
 
----
-
 ## Download
 
 Get the latest binary release (`AdbGui.exe`) here:  
