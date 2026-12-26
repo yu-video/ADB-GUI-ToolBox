@@ -4,7 +4,7 @@ A lightweight Windows Forms GUI for **Android Debug Bridge (ADB)** built with **
 
 Designed to make managing Android devices, diagnosing issues, and removing unwanted adware apps fast and easy—without needing to memorize terminal commands.
 
-![ADB GUI ToolBox Screenshot](adb_gui_screenshorts.png)
+![ADB GUI ToolBox Screenshot](adb_guiscreenshorts.jpg)
 
 ---
 
