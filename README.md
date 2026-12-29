@@ -9,7 +9,7 @@ Designed to make managing Android devices, diagnosing issues, and removing unwan
 ## Download
 
 Get the latest binary release (`AdbGui.exe`) here:  
-**[Download ADB GUI ToolBox v1.0](https://github.com/yu-video/ADB-GUI-ToolBox/releases/tag/v1.1)**
+**[Download ADB GUI ToolBox v1.1](https://github.com/yu-video/ADB-GUI-ToolBox/releases/tag/v1.1)**
 
 > **Note:** This repository provides **binary releases only**. Source code and Android SDK Platform-Tools are not included.
 
